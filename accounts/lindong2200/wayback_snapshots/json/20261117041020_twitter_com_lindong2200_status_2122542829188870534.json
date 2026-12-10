@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2121961430870114304"
+      ],
+      "media_source_tweet_id": [
+        "2122019299191583147"
+      ]
+    },
+    "author_id": "2043300901050322944",
+    "conversation_id": "2122542829188870534",
+    "created_at": "2026-11-17T04:10:20.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T05:10:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122542829188870534"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2011809072308527104",
+          "start": 3,
+          "username": "ichewthings"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/qT0rmAiSRj",
+          "end": 40,
+          "expanded_url": "https://x.com/ichewthings/status/2122019299191583147/video/1",
+          "media_key": "13_2121961430870114304",
+          "start": 17,
+          "url": "https://t.co/qT0rmAiSRj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122542829188870534",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2121961430870114304"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 409
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122019299191583147",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ichewthings: https://t.co/qT0rmAiSRj"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 28213,
+        "height": 1280,
+        "media_key": "13_2121961430870114304",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121961430870114304/img/jm3558SrD4LHzt8K.jpg",
+        "public_metrics": {
+          "view_count": 8794
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121961430870114304/vid/avc1/320x568/zIo0OB11NKTg2dQz.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121961430870114304/vid/avc1/480x852/REijW9s1O7POyoiV.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121961430870114304/vid/avc1/720x1280/09kOH6naTZLG8TV2.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121961430870114304/pl/pDCdIqMJm2efvIYr.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121961430870114304"
+          ],
+          "media_source_tweet_id": [
+            "2122019299191583147"
+          ]
+        },
+        "author_id": "2043300901050322944",
+        "conversation_id": "2122542829188870534",
+        "created_at": "2026-11-17T04:10:20.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T05:10:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122542829188870534"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2011809072308527104",
+              "start": 3,
+              "username": "ichewthings"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qT0rmAiSRj",
+              "end": 40,
+              "expanded_url": "https://x.com/ichewthings/status/2122019299191583147/video/1",
+              "media_key": "13_2121961430870114304",
+              "start": 17,
+              "url": "https://t.co/qT0rmAiSRj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122542829188870534",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2121961430870114304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 409
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122019299191583147",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ichewthings: https://t.co/qT0rmAiSRj"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121961430870114304"
+          ]
+        },
+        "author_id": "2011809072308527104",
+        "conversation_id": "2122019299191583147",
+        "created_at": "2026-11-15T17:30:00.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T18:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122019299191583147"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qT0rmAiSRj",
+              "end": 23,
+              "expanded_url": "https://x.com/ichewthings/status/2122019299191583147/video/1",
+              "media_key": "13_2121961430870114304",
+              "start": 0,
+              "url": "https://t.co/qT0rmAiSRj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122019299191583147",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2121961430870114304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 147,
+          "impression_count": 29436,
+          "like_count": 2326,
+          "quote_count": 51,
+          "reply_count": 8,
+          "retweet_count": 409
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/qT0rmAiSRj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-12T12:11:32.000Z",
+        "description": "18↑‖infp‖🚪‖互fo慢有上限漏掉可以在置顶帖子留言‖祭奠前世@Xilne_cc‖3.0挂一下防止坠机@lindong30小狗@chuF6yuanmen",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 34,
+                "username": "Xilne_cc"
+              },
+              {
+                "end": 64,
+                "start": 54,
+                "username": "lindong30"
+              },
+              {
+                "end": 79,
+                "start": 66,
+                "username": "chuF6yuanmen"
+              }
+            ]
+          }
+        },
+        "id": "2043300901050322944",
+        "is_identity_verified": false,
+        "location": "你心里ദ്ദി˶ᵒ ᵕ ˂)✧",
+        "most_recent_tweet_id": "2122542829188870534",
+        "name": "凜冬2.0",
+        "pinned_tweet_id": "2060445796869546070",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043300901050322944/1777074269",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047823864349294592/4MXgupZK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 258,
+          "following_count": 200,
+          "like_count": 825,
+          "listed_count": 0,
+          "media_count": 44,
+          "tweet_count": 573
+        },
+        "url": "",
+        "username": "lindong2200",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-15T14:34:13.000Z",
+        "description": "all in for some good cheese. check out my straw page https://t.co/kme0UCz3x9",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ichewthings.straw.page",
+                "end": 76,
+                "expanded_url": "https://ichewthings.straw.page",
+                "start": 53,
+                "url": "https://t.co/kme0UCz3x9"
+              }
+            ]
+          }
+        },
+        "id": "2011809072308527104",
+        "is_identity_verified": false,
+        "location": "Your house",
+        "most_recent_tweet_id": "2122477048413462819",
+        "name": "Rat 🎀",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011809072308527104/1784924477",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011809295864655872/ezhTPL3O_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20718,
+          "following_count": 948,
+          "like_count": 59497,
+          "listed_count": 101,
+          "media_count": 1610,
+          "tweet_count": 12616
+        },
+        "url": "",
+        "username": "ichewthings",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
