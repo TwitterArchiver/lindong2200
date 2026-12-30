@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043300901050322944",
+    "conversation_id": "2135168410116039014",
+    "created_at": "2026-12-22T00:19:53.000Z",
+    "display_text_range": [
+      0,
+      132
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T01:19:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2135168410116039014"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 132,
+          "id": "1720665183188922368",
+          "start": 127,
+          "username": "grok"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/EvansRichter/s…",
+          "end": 156,
+          "expanded_url": "https://twitter.com/EvansRichter/status/2134589066104766868",
+          "start": 133,
+          "url": "https://t.co/wEuKcgd2uC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135168410116039014",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134589066104766868",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "请分析这个账号近期的帖子和回复以及 profile, 并尝试描述以下内容喵 \n性别: \n实际年龄: \n心理年龄: \n兴趣爱好: \n性格: \n优点: \n缺点: \n智商 (可估算, 请给出各群指数) : \n描述我的合适形容词: \n疯癫度 (1~100) :\n@grok https://t.co/wEuKcgd2uC"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043300901050322944",
+        "conversation_id": "2135168410116039014",
+        "created_at": "2026-12-22T00:19:53.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T01:19:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2135168410116039014"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 132,
+              "id": "1720665183188922368",
+              "start": 127,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/EvansRichter/s…",
+              "end": 156,
+              "expanded_url": "https://twitter.com/EvansRichter/status/2134589066104766868",
+              "start": 133,
+              "url": "https://t.co/wEuKcgd2uC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135168410116039014",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134589066104766868",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "请分析这个账号近期的帖子和回复以及 profile, 并尝试描述以下内容喵 \n性别: \n实际年龄: \n心理年龄: \n兴趣爱好: \n性格: \n优点: \n缺点: \n智商 (可估算, 请给出各群指数) : \n描述我的合适形容词: \n疯癫度 (1~100) :\n@grok https://t.co/wEuKcgd2uC"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2083858416402079745",
+        "conversation_id": "2134589066104766868",
+        "created_at": "2026-12-20T09:57:46.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T10:57:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134589066104766868"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 132,
+              "id": "1720665183188922368",
+              "start": 127,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/OrganischesEtw…",
+              "end": 156,
+              "expanded_url": "https://twitter.com/OrganischesEtw/status/2134588700793442498",
+              "start": 133,
+              "url": "https://t.co/o5u0HhoY3U"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134589066104766868",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 618,
+          "like_count": 7,
+          "quote_count": 3,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134588700793442498",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "请分析这个账号近期的帖子和回复以及 profile, 并尝试描述以下内容喵 \n性别: \n实际年龄: \n心理年龄: \n兴趣爱好: \n性格: \n优点: \n缺点: \n智商 (可估算, 请给出各群指数) : \n描述我的合适形容词: \n疯癫度 (1~100) :\n@grok https://t.co/o5u0HhoY3U"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-12T12:11:32.000Z",
+        "description": "18↑‖infp‖🚪‖互fo慢有上限漏掉可以在置顶帖子留言‖祭奠前世@Xilne_cc‖3.0挂一下防止坠机@lindong30小狗@chuF6yuanmen",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 34,
+                "username": "Xilne_cc"
+              },
+              {
+                "end": 64,
+                "start": 54,
+                "username": "lindong30"
+              },
+              {
+                "end": 79,
+                "start": 66,
+                "username": "chuF6yuanmen"
+              }
+            ]
+          }
+        },
+        "id": "2043300901050322944",
+        "is_identity_verified": false,
+        "location": "你心里ദ്ദി˶ᵒ ᵕ ˂)✧",
+        "most_recent_tweet_id": "2135168410116039014",
+        "name": "凜冬2.0",
+        "pinned_tweet_id": "2060445796869546070",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043300901050322944/1777074269",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047823864349294592/4MXgupZK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 253,
+          "following_count": 193,
+          "like_count": 836,
+          "listed_count": 0,
+          "media_count": 49,
+          "tweet_count": 601
+        },
+        "url": "",
+        "username": "lindong2200",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-02T10:13:53.000Z",
+        "description": "男\n只对我的信仰负责，这就是本账号所阐述的一切观点的唯一原因。\n外界对我的看法，说白了我不在乎。因为我是特殊材料制成的。\n小号@AurelianOrient  是里推，欢迎熟人来和我玩。\n🇵🇸🕊️\n欢迎互fo，互fo欢迎扩列",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 63,
+                "username": "AurelianOrient"
+              }
+            ]
+          }
+        },
+        "id": "2083858416402079745",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2135112204387291289",
+        "name": "穿靴子的猫",
+        "pinned_tweet_id": "2135026683623440877",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2083858416402079745/1785666289",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130944671119814656/NIGSLbSn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 941,
+          "following_count": 1814,
+          "like_count": 32888,
+          "listed_count": 1,
+          "media_count": 258,
+          "tweet_count": 8869
+        },
+        "url": "",
+        "username": "EvansRichter",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2135168426674946417",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9546394,
+          "following_count": 4,
+          "like_count": 147,
+          "listed_count": 8529,
+          "media_count": 4168450,
+          "tweet_count": 159033775
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}
